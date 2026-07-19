@@ -12,6 +12,10 @@ import { AdapterDayjs } from "@mui/x-date-pickers/AdapterDayjs";
 import App from "./App";
 import theme from "./theme/theme";
 import "./index.css";
+import dayjs from "dayjs";
+import customParseFormat from "dayjs/plugin/customParseFormat";
+
+dayjs.extend(customParseFormat);
 
 ReactDOM.createRoot(document.getElementById("root")!).render(
   <React.StrictMode>

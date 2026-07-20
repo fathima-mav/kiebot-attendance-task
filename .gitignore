@@ -1,0 +1,24 @@
+# Environment variables
+.env
+.env.local
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Django
+backend/staticfiles/
+backend/media/
+
+# React
+frontend/node_modules/
+frontend/dist/
+
+# Editor
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db

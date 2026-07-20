@@ -766,6 +766,10 @@ const [bulkDialogOpen, setBulkDialogOpen] =
             setSelectedOvertimeType
           }
         />
+        <BulkRequestDialog
+  open={bulkDialogOpen}
+  onClose={() => setBulkDialogOpen(false)}
+/>
 
         
       </Box>
